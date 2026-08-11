@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nourhan Elshami | Programming Instructor & Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Nourhan Elshami, a programming instructor and full-stack developer building web apps with PHP, MySQL, Vue.js and React." />
+  <meta name="author" content="Nourhan Elshami" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nourhan Elshami | Programming Instructor & Full-Stack Developer" />
+  <meta property="og:description" content="Teaching programming and building modern, responsive web applications." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Bootstrap 5 (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome (CDN) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Custom styles (relative path) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Nourhan<span>.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#teaching">Teaching</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+          <a class="btn btn-cyan btn-sm" href="#contact"><i class="fa-solid fa-paper-plane me-2"></i>Hire Me</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO / HOME ============ -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <p class="hero-greeting mb-0">Hello, I'm</p>
+        <h1 class="hero-name">Nourhan Elshami</h1>
+        <p class="hero-role"><span id="typed"></span><span class="text-cyan">|</span></p>
+        <p class="hero-text">
+          Programming Instructor &amp; Full-Stack Developer. I teach students how to write clean,
+          modern code and I build fast, responsive web applications with PHP, MySQL, Vue.js and React.
+        </p>
+
+        <div class="d-flex flex-wrap gap-3 mt-4 justify-content-center justify-content-lg-start">
+          <a href="#projects" class="btn btn-cyan"><i class="fa-solid fa-folder-open me-2"></i>View My Projects</a>
+          <a href="#contact" class="btn btn-outline-cyan"><i class="fa-regular fa-envelope me-2"></i>Contact Me</a>
+        </div>
+
+        <!-- Quick stats -->
+        <div class="d-flex flex-wrap hero-stats mt-5">
+          <div><div class="stat-value">5+</div><div class="stat-label">Years Teaching</div></div>
+          <div><div class="stat-value">500+</div><div class="stat-label">Students Trained</div></div>
+          <div><div class="stat-value">30+</div><div class="stat-label">Projects Built</div></div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="hero-visual floating">
+          <img src="images/profile.jpg" alt="Nourhan Elshami's developer workspace" width="800" height="800" />
+        </div>
+        <!-- Decorative code snippet -->
+        <div class="code-window mx-lg-3">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div><span class="key">const</span> instructor = {</div>
+          <div>&nbsp;&nbsp;name: <span class="str">'Nourhan Elshami'</span>,</div>
+          <div>&nbsp;&nbsp;stack: [<span class="str">'PHP'</span>, <span class="str">'Vue'</span>, <span class="str">'React'</span>],</div>
+          <div>&nbsp;&nbsp;teaching: <span class="str">true</span></div>
+          <div>};</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section section-alt" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 reveal">
+        <div class="about-img-wrap">
+          <img src="images/project-1.jpg" alt="Abstract code background" loading="lazy" width="1024" height="640" />
+        </div>
+      </div>
+
+      <div class="col-lg-7 reveal">
+        <span class="section-label"><i class="fa-solid fa-user"></i> About Me</span>
+        <h2 class="section-title">Teaching code by day, building products by night</h2>
+        <p class="section-subtitle">
+          I'm Nourhan Elshami, a Programming Instructor and Full-Stack Developer. I help beginners and
+          career switchers go from their first HTML tag to shipping complete, database-driven web
+          applications — and I apply the same standards to the projects I build for clients.
+        </p>
+
+        <ul class="about-list list-unstyled mt-4">
+          <li><i class="fa-solid fa-circle-check"></i><span>Years of classroom and online teaching experience across front-end and back-end topics.</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>Full-stack delivery: responsive interfaces, REST/Ajax integrations, PHP &amp; MySQL back-ends.</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>Strong focus on clean code, Git workflows and practical, project-based learning.</span></li>
+        </ul>
+
+        <div class="row g-3 mt-2">
+          <div class="col-sm-6">
+            <div class="card-soft p-3 d-flex align-items-center gap-3">
+              <span class="icon-badge"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <div><h6 class="mb-0 text-white">Instructor</h6><small class="text-muted-soft">Curriculum &amp; mentoring</small></div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card-soft p-3 d-flex align-items-center gap-3">
+              <span class="icon-badge"><i class="fa-solid fa-code"></i></span>
+              <div><h6 class="mb-0 text-white">Developer</h6><small class="text-muted-soft">Front-end &amp; back-end</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label"><i class="fa-solid fa-layer-group"></i> Skills</span>
+      <h2 class="section-title">Technologies I work with</h2>
+      <p class="section-subtitle mx-auto">A practical stack I use every day — both in the classroom and in production projects.</p>
+    </div>
+
+    <!-- Skill cards -->
+    <div class="row g-3 mt-4 reveal">
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-brands fa-html5"></i><h6>HTML5</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-brands fa-css3-alt"></i><h6>CSS3</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-brands fa-square-js"></i><h6>JavaScript</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-brands fa-bootstrap"></i><h6>Bootstrap</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-brands fa-php"></i><h6>PHP</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-solid fa-database"></i><h6>MySQL</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-brands fa-vuejs"></i><h6>Vue.js</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-brands fa-react"></i><h6>React</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-brands fa-git-alt"></i><h6>Git &amp; GitHub</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-solid fa-arrows-rotate"></i><h6>Ajax</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-solid fa-dollar-sign"></i><h6>jQuery</h6></div></div>
+      <div class="col-6 col-md-4 col-lg-3"><div class="card-soft skill-card"><i class="fa-solid fa-mobile-screen"></i><h6>Responsive UI</h6></div></div>
+    </div>
+
+    <!-- Progress bars -->
+    <div class="row g-4 mt-4 reveal">
+      <div class="col-lg-6">
+        <div class="skill-bar">
+          <div class="d-flex justify-content-between"><span>HTML &amp; CSS</span><span>95%</span></div>
+          <div class="progress"><div class="progress-bar" data-value="95"></div></div>
+        </div>
+        <div class="skill-bar">
+          <div class="d-flex justify-content-between"><span>JavaScript &amp; jQuery</span><span>90%</span></div>
+          <div class="progress"><div class="progress-bar" data-value="90"></div></div>
+        </div>
+        <div class="skill-bar">
+          <div class="d-flex justify-content-between"><span>Bootstrap</span><span>92%</span></div>
+          <div class="progress"><div class="progress-bar" data-value="92"></div></div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="skill-bar">
+          <div class="d-flex justify-content-between"><span>PHP &amp; MySQL</span><span>88%</span></div>
+          <div class="progress"><div class="progress-bar" data-value="88"></div></div>
+        </div>
+        <div class="skill-bar">
+          <div class="d-flex justify-content-between"><span>Vue.js</span><span>85%</span></div>
+          <div class="progress"><div class="progress-bar" data-value="85"></div></div>
+        </div>
+        <div class="skill-bar">
+          <div class="d-flex justify-content-between"><span>React</span><span>80%</span></div>
+          <div class="progress"><div class="progress-bar" data-value="80"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section section-alt" id="experience">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label"><i class="fa-solid fa-briefcase"></i> Experience</span>
+      <h2 class="section-title">My professional journey</h2>
+      <p class="section-subtitle mx-auto">A timeline of teaching and development work. Replace the entries with your own details at any time.</p>
+    </div>
+
+    <div class="row justify-content-center mt-5">
+      <div class="col-lg-9 reveal">
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="card-soft p-4">
+              <span class="timeline-date">2022 — Present</span>
+              <h5 class="text-white mt-2 mb-1">Senior Programming Instructor</h5>
+              <p class="text-cyan mb-2" style="font-size:.9rem;">Training Center / Online Academy</p>
+              <p class="text-muted-soft mb-0">
+                Design and deliver full web-development tracks covering HTML, CSS, JavaScript, Bootstrap,
+                PHP, MySQL and modern frameworks. Mentor students through capstone projects and code reviews.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="card-soft p-4">
+              <span class="timeline-date">2021 — Present</span>
+              <h5 class="text-white mt-2 mb-1">Full-Stack Developer (Freelance)</h5>
+              <p class="text-cyan mb-2" style="font-size:.9rem;">Remote</p>
+              <p class="text-muted-soft mb-0">
+                Build responsive websites, dashboards and CRUD systems using PHP &amp; MySQL back-ends with
+                Vue.js or React front-ends, Ajax data flows and Git-based delivery.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="card-soft p-4">
+              <span class="timeline-date">2020 — 2022</span>
+              <h5 class="text-white mt-2 mb-1">Web Development Instructor</h5>
+              <p class="text-cyan mb-2" style="font-size:.9rem;">Bootcamp / Workshops</p>
+              <p class="text-muted-soft mb-0">
+                Ran intensive front-end workshops for beginners, focusing on responsive layouts with
+                Bootstrap and hands-on JavaScript practice.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="card-soft p-4">
+              <span class="timeline-date">2019 — 2020</span>
+              <h5 class="text-white mt-2 mb-1">Front-End Developer</h5>
+              <p class="text-cyan mb-2" style="font-size:.9rem;">Web Agency</p>
+              <p class="text-muted-soft mb-0">
+                Converted designs into pixel-accurate, accessible and mobile-first interfaces using
+                HTML, CSS, JavaScript and jQuery.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label"><i class="fa-solid fa-folder-open"></i> Projects</span>
+      <h2 class="section-title">Selected work</h2>
+      <p class="section-subtitle mx-auto">Sample projects — swap the images, titles, links and descriptions with your own.</p>
+    </div>
+
+    <!-- Filter buttons -->
+    <div class="d-flex flex-wrap justify-content-center gap-2 mt-4 reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="frontend">Front-End</button>
+      <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+      <button class="filter-btn" data-filter="teaching">Teaching</button>
+    </div>
+
+    <div class="row g-4 mt-2">
+
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-4 project-item reveal" data-category="fullstack">
+        <div class="card-soft project-card">
+          <div class="project-thumb"><img src="images/project-2.jpg" alt="Admin dashboard project" loading="lazy" /></div>
+          <div class="p-4">
+            <h5 class="text-white">Admin Dashboard</h5>
+            <p class="text-muted-soft" style="font-size:.9rem;">Analytics dashboard with charts, role-based access and a PHP/MySQL API.</p>
+            <div class="mb-3">
+              <span class="tech-pill">Vue.js</span><span class="tech-pill">PHP</span><span class="tech-pill">MySQL</span>
+            </div>
+            <div class="d-flex gap-2">
+              <a href="#" class="btn btn-cyan btn-sm"><i class="fa-solid fa-arrow-up-right-from-square me-2"></i>Live Demo</a>
+              <a href="#" class="btn btn-outline-cyan btn-sm"><i class="fa-brands fa-github me-2"></i>GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-4 project-item reveal" data-category="fullstack">
+        <div class="card-soft project-card">
+          <div class="project-thumb"><img src="images/project-3.jpg" alt="E-commerce store project" loading="lazy" /></div>
+          <div class="p-4">
+            <h5 class="text-white">E-Commerce Store</h5>
+            <p class="text-muted-soft" style="font-size:.9rem;">Product catalog, cart and checkout flow with an admin panel for orders.</p>
+            <div class="mb-3">
+              <span class="tech-pill">PHP</span><span class="tech-pill">MySQL</span><span class="tech-pill">Bootstrap</span>
+            </div>
+            <div class="d-flex gap-2">
+              <a href="#" class="btn btn-cyan btn-sm"><i class="fa-solid fa-arrow-up-right-from-square me-2"></i>Live Demo</a>
+              <a href="#" class="btn btn-outline-cyan btn-sm"><i class="fa-brands fa-github me-2"></i>GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-4 project-item reveal" data-category="teaching fullstack">
+        <div class="card-soft project-card">
+          <div class="project-thumb"><img src="images/project-4.jpg" alt="Learning platform project" loading="lazy" /></div>
+          <div class="p-4">
+            <h5 class="text-white">Learning Platform</h5>
+            <p class="text-muted-soft" style="font-size:.9rem;">Course platform with lessons, progress tracking and student quizzes.</p>
+            <div class="mb-3">
+              <span class="tech-pill">React</span><span class="tech-pill">Ajax</span><span class="tech-pill">MySQL</span>
+            </div>
+            <div class="d-flex gap-2">
+              <a href="#" class="btn btn-cyan btn-sm"><i class="fa-solid fa-arrow-up-right-from-square me-2"></i>Live Demo</a>
+              <a href="#" class="btn btn-outline-cyan btn-sm"><i class="fa-brands fa-github me-2"></i>GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="col-md-6 col-lg-4 project-item reveal" data-category="frontend">
+        <div class="card-soft project-card">
+          <div class="project-thumb"><img src="images/project-5.jpg" alt="Task manager project" loading="lazy" /></div>
+          <div class="p-4">
+            <h5 class="text-white">Task Manager</h5>
+            <p class="text-muted-soft" style="font-size:.9rem;">Kanban board with drag-free column moves, filters and local storage.</p>
+            <div class="mb-3">
+              <span class="tech-pill">JavaScript</span><span class="tech-pill">Bootstrap</span><span class="tech-pill">CSS3</span>
+            </div>
+            <div class="d-flex gap-2">
+              <a href="#" class="btn btn-cyan btn-sm"><i class="fa-solid fa-arrow-up-right-from-square me-2"></i>Live Demo</a>
+              <a href="#" class="btn btn-outline-cyan btn-sm"><i class="fa-brands fa-github me-2"></i>GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="col-md-6 col-lg-4 project-item reveal" data-category="frontend">
+        <div class="card-soft project-card">
+          <div class="project-thumb"><img src="images/project-6.jpg" alt="Weather app project" loading="lazy" /></div>
+          <div class="p-4">
+            <h5 class="text-white">Weather App</h5>
+            <p class="text-muted-soft" style="font-size:.9rem;">Mobile-first weather app consuming a public REST API with Ajax requests.</p>
+            <div class="mb-3">
+              <span class="tech-pill">JavaScript</span><span class="tech-pill">Ajax</span><span class="tech-pill">jQuery</span>
+            </div>
+            <div class="d-flex gap-2">
+              <a href="#" class="btn btn-cyan btn-sm"><i class="fa-solid fa-arrow-up-right-from-square me-2"></i>Live Demo</a>
+              <a href="#" class="btn btn-outline-cyan btn-sm"><i class="fa-brands fa-github me-2"></i>GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="col-md-6 col-lg-4 project-item reveal" data-category="teaching frontend">
+        <div class="card-soft project-card">
+          <div class="project-thumb"><img src="images/project-1.jpg" alt="Course starter templates project" loading="lazy" /></div>
+          <div class="p-4">
+            <h5 class="text-white">Course Starter Kits</h5>
+            <p class="text-muted-soft" style="font-size:.9rem;">Open-source starter templates and exercises I use with my students.</p>
+            <div class="mb-3">
+              <span class="tech-pill">HTML</span><span class="tech-pill">CSS</span><span class="tech-pill">Git</span>
+            </div>
+            <div class="d-flex gap-2">
+              <a href="#" class="btn btn-cyan btn-sm"><i class="fa-solid fa-arrow-up-right-from-square me-2"></i>Live Demo</a>
+              <a href="#" class="btn btn-outline-cyan btn-sm"><i class="fa-brands fa-github me-2"></i>GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEACHING ============ -->
+<section class="section section-alt" id="teaching">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label"><i class="fa-solid fa-chalkboard-user"></i> Teaching</span>
+      <h2 class="section-title">What I teach</h2>
+      <p class="section-subtitle mx-auto">Project-based lessons that take students from fundamentals to full applications.</p>
+    </div>
+
+    <div class="row g-3 mt-4 reveal">
+      <div class="col-md-6 col-lg-4"><div class="card-soft teach-card"><i class="fa-brands fa-html5"></i><div><h6>HTML &amp; CSS</h6><p>Semantic markup, Flexbox, Grid, responsive layouts</p></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card-soft teach-card"><i class="fa-brands fa-square-js"></i><div><h6>JavaScript</h6><p>ES6+, DOM, events, async requests, clean patterns</p></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card-soft teach-card"><i class="fa-brands fa-bootstrap"></i><div><h6>Bootstrap</h6><p>Grid system, components, utilities, custom themes</p></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card-soft teach-card"><i class="fa-brands fa-php"></i><div><h6>PHP</h6><p>OOP, forms, sessions, authentication, MVC basics</p></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card-soft teach-card"><i class="fa-solid fa-database"></i><div><h6>MySQL</h6><p>Schema design, CRUD, joins, prepared statements</p></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card-soft teach-card"><i class="fa-brands fa-vuejs"></i><div><h6>Vue.js</h6><p>Components, reactivity, routing, state management</p></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card-soft teach-card"><i class="fa-brands fa-react"></i><div><h6>React</h6><p>Hooks, props &amp; state, component architecture</p></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card-soft teach-card"><i class="fa-brands fa-git-alt"></i><div><h6>Git &amp; GitHub</h6><p>Branching, pull requests, collaboration workflows</p></div></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card-soft teach-card"><i class="fa-solid fa-arrows-rotate"></i><div><h6>Ajax &amp; jQuery</h6><p>Consuming APIs and building dynamic interfaces</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5 reveal">
+        <span class="section-label"><i class="fa-regular fa-envelope"></i> Contact</span>
+        <h2 class="section-title">Let's work together</h2>
+        <p class="section-subtitle">
+          Available for freelance development work, training sessions and technical mentoring.
+          Send a message and I'll reply as soon as possible.
+        </p>
+
+        <div class="card-soft p-3 d-flex align-items-center gap-3 mt-4">
+          <span class="icon-badge"><i class="fa-regular fa-envelope"></i></span>
+          <div><small class="text-muted-soft d-block">Email</small><a href="mailto:nourhan.elshami@example.com" class="text-white">nourhan.elshami@example.com</a></div>
+        </div>
+
+        <div class="d-flex gap-2 mt-4">
+          <a href="https://github.com/" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:nourhan.elshami@example.com" class="social-link" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-7 reveal">
+        <div class="card-soft p-4 p-md-5">
+          <!-- Static form: validated in js/main.js, opens the visitor's mail client -->
+          <form id="contactForm" novalidate>
+            <div class="mb-3">
+              <label class="form-label" for="name">Your Name</label>
+              <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required />
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="email">Your Email</label>
+              <input type="email" class="form-control" id="email" name="email" placeholder="name@example.com" required />
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-control" id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-cyan w-100"><i class="fa-solid fa-paper-plane me-2"></i>Send Message</button>
+            <div id="formFeedback" class="alert mt-3 d-none" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center">
+    <span>&copy; <span id="year"></span> Nourhan Elshami. All rights reserved.</span>
+    <span>Built with HTML, CSS, Bootstrap 5 &amp; JavaScript</span>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- Bootstrap bundle (CDN) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom scripts (relative path) -->
+<script src="js/main.js"></script>
+</body>
+</html>
