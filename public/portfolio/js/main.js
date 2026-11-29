@@ -133,7 +133,7 @@ document.addEventListener('DOMContentLoaded', function () {
       // No backend in this static project: open the visitor's mail client.
       const subject = encodeURIComponent('Portfolio contact from ' + name);
       const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
-      window.location.href = 'mailto:nourhan.elshami@example.com?subject=' + subject + '&body=' + body;
+      window.location.href = 'mailto:nourhanelshami3@gmail.com?subject=' + subject + '&body=' + body;
 
       feedback.className = 'alert mt-3';
       feedback.style.background = 'rgba(34,211,238,.12)';
@@ -155,3 +155,4 @@ document.addEventListener('DOMContentLoaded', function () {
   /* ---------- 10. Current year in footer ---------- */
   document.getElementById('year').textContent = new Date().getFullYear();
 });
+
